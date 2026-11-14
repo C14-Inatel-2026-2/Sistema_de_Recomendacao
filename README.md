@@ -1,6 +1,7 @@
 # Sistema de Recomendação
  
 Sistema de recomendação de itens (livros, filmes, produtos, etc) com três estratégias intercambiáveis: filtragem colaborativa, filtragem baseada em conteúdo e um recomendador híbrido. Projeto acadêmico de Engenharia de Software.
+Link disponibilizado pelo Render: https://recsys-front.onrender.com/
 
 ## Funcionamento do sistema
 

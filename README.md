@@ -62,3 +62,16 @@ jenkins/                 # Configurações em código de Jenkins
 |  Entrega contínua |            Pipeline Jenkins com build, testes, relatórios e deploy automático só na main            |
 | Reprodutibilidade |                               Dependências com versões fixas e npm ci                               |
 
+## Refactorings
+
+Remoção de código morto [https://github.com/C14-Inatel-2026-2/Sistema_de_Recomendacao/commit/d0a83dda1de3ea559f74962cf244b7d5d75b50a1](RF1). Foi excluído trechos de códigos do front-end que não eram usados em lugar algum do projeto. Inicialmente, foram criados como um pequeno esboço do que existe hoje.
+
+Separação das funcionalidades em `main.py` [https://github.com/C14-Inatel-2026-2/Sistema_de_Recomendacao/commit/ce5678af0e7b5976cba81cce7f717b8754e23407](RF2). O arquivo mantia as rotas e esquemas em um único lugar, prejudicando a organização em geral. Foi criado um `app.py` e `schemas.py` para as rotas e esquemas, respectivamente.
+
+Movido códigos de configuração do Jenkins [https://github.com/C14-Inatel-2026-2/Sistema_de_Recomendacao/commit/fdca6950dd2148d17298ecfd2ffb54136b4741e8](RF3). O Jenkins não foi capaz de encontrar seus arquivos de configuração enquanto fora de uma pasta `jenkins/`. Com o refactor, isto se tornou possível.
+
+Remoção de arquivo duplicado (`fend/.gitignore`) e arquivo não utilizado (`render.yml`) [https://github.com/C14-Inatel-2026-2/Sistema_de_Recomendacao/commit/02b4474b560ae9d1a6f5383c2537c2bf3bb659ab#diff-e6ffa5dc854b843b3ee3c3c28f8eae2f436c2df2b1ca299cca1fa5982e390cf8](RF4). O arquivo referente ao Render foi substituído pelo `render.yaml` já com demais correções. O arquivo `.gitignore` em `fend/` pode ser simplificado pelo único arquivo presente na raíz.
+
+## Uso de IA
+
+Foi feito uso somente de Claude Sonnet 5.5. A IA foi utilizada principalmente para a construção do Backend e Frontend com as tecnologias mencionadas anteriormente e na busca de informações sobre erros relacionados às ferramentas Jenkins, Docker e Render.
